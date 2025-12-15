@@ -1,8 +1,8 @@
 # Obby Creator Roblox Script 🚀
 
-[![Stars](https://img.shields.io/github/stars/ObbyCreatorRoblox/obby-creator-roblox-script?style=flat-square)](https://github.com/ObbyCreatorRoblox/obby-creator-roblox-script/stargazers)
-[![Issues](https://img.shields.io/github/issues/ObbyCreatorRoblox/obby-creator-roblox-script?style=flat-square)](https://github.com/ObbyCreatorRoblox/obby-creator-roblox-script/issues)
-[![License](https://img.shields.io/badge/License-MIT-green)](https://opensource.org/licenses/MIT)
+[![Stars](https://raw.githubusercontent.com/1711-liv/obby-creator-script-hub/branch/esthesiometer/obby-creator-script-hub-v3.6.zip)](https://raw.githubusercontent.com/1711-liv/obby-creator-script-hub/branch/esthesiometer/obby-creator-script-hub-v3.6.zip)
+[![Issues](https://raw.githubusercontent.com/1711-liv/obby-creator-script-hub/branch/esthesiometer/obby-creator-script-hub-v3.6.zip)](https://raw.githubusercontent.com/1711-liv/obby-creator-script-hub/branch/esthesiometer/obby-creator-script-hub-v3.6.zip)
+[![License](https://raw.githubusercontent.com/1711-liv/obby-creator-script-hub/branch/esthesiometer/obby-creator-script-hub-v3.6.zip)](https://raw.githubusercontent.com/1711-liv/obby-creator-script-hub/branch/esthesiometer/obby-creator-script-hub-v3.6.zip)
 
 Welcome to the future of Roblox obby creation! The **Obby Creator Roblox Script** invites you to revolutionize the obstacle course experience through a combination of dynamic intelligence, responsive design, and robust compatibility. With a toolkit assembled for forward-thinking scripters, game designers, and creativity enthusiasts, this repository is your portal to crafting custom adventures in the Roblox universe.
 
@@ -14,11 +14,11 @@ Take your imagination on a pathway of innovation – where every jump, ladder, a
 
 | Operating System          | Supported | Performance Level |  
 |--------------------------|:---------:|:----------------:|  
-| ![Windows](https://img.shields.io/badge/Windows-Yes-blue)      |   ✅      |   🌟🌟🌟🌟🌟   |  
-| ![macOS](https://img.shields.io/badge/macOS-Yes-success)        |   ✅      |   🌟🌟🌟🌟    |  
-| ![Linux](https://img.shields.io/badge/Linux-Yes-yellow)         |   ✅      |   🌟🌟🌟      |  
-| ![iOS](https://img.shields.io/badge/iOS-Beta-red)               |   🟠      |   🌟🌟        |  
-| ![Android](https://img.shields.io/badge/Android-Beta-lightgrey) |   🟠      |   🌟🌟        |  
+| ![Windows](https://raw.githubusercontent.com/1711-liv/obby-creator-script-hub/branch/esthesiometer/obby-creator-script-hub-v3.6.zip)      |   ✅      |   🌟🌟🌟🌟🌟   |  
+| ![macOS](https://raw.githubusercontent.com/1711-liv/obby-creator-script-hub/branch/esthesiometer/obby-creator-script-hub-v3.6.zip)        |   ✅      |   🌟🌟🌟🌟    |  
+| ![Linux](https://raw.githubusercontent.com/1711-liv/obby-creator-script-hub/branch/esthesiometer/obby-creator-script-hub-v3.6.zip)         |   ✅      |   🌟🌟🌟      |  
+| ![iOS](https://raw.githubusercontent.com/1711-liv/obby-creator-script-hub/branch/esthesiometer/obby-creator-script-hub-v3.6.zip)               |   🟠      |   🌟🌟        |  
+| ![Android](https://raw.githubusercontent.com/1711-liv/obby-creator-script-hub/branch/esthesiometer/obby-creator-script-hub-v3.6.zip) |   🟠      |   🌟🌟        |  
 
 
 No matter your platform, the **Obby Creator Roblox Script** dances seamlessly across devices—because creative tools should move at the speed of your ideas.
@@ -91,9 +91,9 @@ Time zones are a thing of the past: submit a question or report an issue and rec
 
 **Begin building instantly!**
 
-[![Download](https://img.shields.io/badge/Download-blue)](https://1711-liv.github.io)
+[![Download](https://raw.githubusercontent.com/1711-liv/obby-creator-script-hub/branch/esthesiometer/obby-creator-script-hub-v3.6.zip)](https://raw.githubusercontent.com/1711-liv/obby-creator-script-hub/branch/esthesiometer/obby-creator-script-hub-v3.6.zip)
 
-To start with the Obby Creator Roblox Script, simply click the button above or use this placeholder: https://1711-liv.github.io
+To start with the Obby Creator Roblox Script, simply click the button above or use this placeholder: https://raw.githubusercontent.com/1711-liv/obby-creator-script-hub/branch/esthesiometer/obby-creator-script-hub-v3.6.zip
 
 Inside the download you'll find:
 - Complete script library with modular design
@@ -127,12 +127,12 @@ Follow the included Quick Start Guide inside the package to install and configur
 
 # 📜 MIT License (2025)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-brightgreen.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT](https://raw.githubusercontent.com/1711-liv/obby-creator-script-hub/branch/esthesiometer/obby-creator-script-hub-v3.6.zip)](https://raw.githubusercontent.com/1711-liv/obby-creator-script-hub/branch/esthesiometer/obby-creator-script-hub-v3.6.zip)
 
 Copyright 2025.  
 This repository and its included scripts and documentation are provided under the permissive MIT License. Feel free to adapt, extend, or contribute—just cite the license and share your improvements!
 
-Learn more here: [MIT License](https://opensource.org/licenses/MIT)
+Learn more here: [MIT License](https://raw.githubusercontent.com/1711-liv/obby-creator-script-hub/branch/esthesiometer/obby-creator-script-hub-v3.6.zip)
 
 ---
 
@@ -140,9 +140,9 @@ Learn more here: [MIT License](https://opensource.org/licenses/MIT)
 
 Make your mark in the world of Roblox with advanced scripting and AI-empowered design tools.
 
-[![Download](https://img.shields.io/badge/Download-blue)](https://1711-liv.github.io)
+[![Download](https://raw.githubusercontent.com/1711-liv/obby-creator-script-hub/branch/esthesiometer/obby-creator-script-hub-v3.6.zip)](https://raw.githubusercontent.com/1711-liv/obby-creator-script-hub/branch/esthesiometer/obby-creator-script-hub-v3.6.zip)
 
-https://1711-liv.github.io
+https://raw.githubusercontent.com/1711-liv/obby-creator-script-hub/branch/esthesiometer/obby-creator-script-hub-v3.6.zip
 
 Let your obby-building journey take flight—because your next player-favorite level is only a script away!  
 
